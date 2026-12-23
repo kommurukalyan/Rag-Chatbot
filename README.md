@@ -1,4 +1,4 @@
-# IT Support Agentic RAG Copilot
+# IT Support Agentic RAG Chatbot
 
 A chat assistant for IT support. It answers from three places and **decides by itself which one to use**:
 
